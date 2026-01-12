@@ -1,0 +1,44 @@
+name: mobile_app
+description: "A Flutter project for TDD."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  collection: ^1.19.1
+
+  # State management
+  flutter_bloc: ^8.1.5
+
+  # Code generation
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+
+  # Dependency injection
+  get_it: ^7.6.7
+  injectable: ^2.5.1
+
+  # UI
+  fluttertoast: ^8.2.4
+
+dev_dependencies:
+  # Testing
+  flutter_test:
+    sdk: flutter
+  mocktail: ^1.0.4
+
+  flutter_lints: ^5.0.0
+
+  # Code generators
+  build_runner: ^2.4.8
+  freezed: ^2.4.7
+  json_serializable: ^6.7.1
+  injectable_generator: ^2.6.1
+
+flutter:
+  uses-material-design: true
